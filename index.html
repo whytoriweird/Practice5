@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MVC Практична №5</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <h1>IT Courses <span>Hub</span></h1>
+            <button id="btn-logout" class="btn btn-danger hidden">Вийти з акаунта</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="login-section" class="card text-center">
+            <h2>Авторизація в системі</h2>
+            <p>Будь ласка, оберіть вашу роль для входу:</p>
+            <div class="auth-buttons">
+                <button id="btn-login-user" class="btn btn-primary">Увійти як Студент (User)</button>
+                <button id="btn-login-admin" class="btn btn-secondary">Увійти як Адміністратор (Admin)</button>
+            </div>
+        </section>
+
+        <section id="user-section" class="hidden">
+            <h2 class="welcome-text">👋 Вітаємо у Кабінеті Студента!</h2>
+            <p>Тут ви можете переглядати доступні навчальні матеріали.</p>
+        </section>
+
+        <section id="admin-section" class="hidden">
+            <h2 class="welcome-text admin-title">⚙️ Панель Адміністратора</h2>
+            <div class="card bg-light">
+                <h3>Додати новий курс</h3>
+                <form id="add-course-form" class="flex-form">
+                    <input type="text" id="course-title" placeholder="Назва курсу (напр. React для початківців)" required>
+                    <button type="submit" class="btn btn-success">Додати</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="data-section" class="hidden card mt-20">
+            <h3>📚 Каталог курсів:</h3>
+            <ul id="course-list" class="item-list">
+                </ul>
+        </section>
+    </main>
+
+    <script type="module" src="./js/controller.js"></script>
+</body>
+</html>
